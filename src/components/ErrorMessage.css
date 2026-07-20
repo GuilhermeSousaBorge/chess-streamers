@@ -1,0 +1,38 @@
+.error-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  gap: 16px;
+  text-align: center;
+}
+
+.error-icon {
+  font-size: 48px;
+}
+
+.error-text {
+  font-size: 18px;
+  color: #f87171;
+}
+
+.error-retry {
+  padding: 10px 24px;
+  font-size: 16px;
+  background-color: #81b64c;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.error-retry:hover {
+  background-color: #6a9e3a;
+}
+
+.error-retry:focus-visible {
+  outline: 2px solid #81b64c;
+  outline-offset: 2px;
+}

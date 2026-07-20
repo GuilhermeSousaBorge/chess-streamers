@@ -1,0 +1,40 @@
+.search-bar {
+  display: flex;
+  align-items: center;
+  max-width: 400px;
+  margin: 0 auto 32px;
+  background-color: #16213e;
+  border-radius: 8px;
+  padding: 0 16px;
+  border: 2px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.search-bar:focus-within {
+  border-color: #81b64c;
+}
+
+.search-icon {
+  font-size: 18px;
+  margin-right: 8px;
+  flex-shrink: 0;
+}
+
+.search-input {
+  width: 100%;
+  padding: 12px 0;
+  background: none;
+  border: none;
+  color: #e0e0e0;
+  font-size: 16px;
+  outline: none;
+}
+
+.search-input::placeholder {
+  color: #6b7280;
+}
+
+.search-input::-webkit-search-cancel-button {
+  filter: invert(1);
+  cursor: pointer;
+}
